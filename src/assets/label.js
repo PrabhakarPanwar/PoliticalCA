@@ -4,6 +4,15 @@ export const NAV_LINKS = [
   { href: "contact", label: "Contact" },
 ];
 
+export const SERVICES_LIST = [
+  "Political Campaign Ads",
+  "Business Growth Ads",
+  "Retargeting & Funnel",
+  "Creative Production",
+  "Strategy & Audit",
+  "Other",
+];
+
 export const Steps = [
   {
     step: "01",
@@ -19,5 +28,29 @@ export const Steps = [
     step: "03",
     title: "Optimise & Scale",
     desc: "Daily monitoring, A/B testing, and budget reallocation toward what works. You get weekly reports, plain and simple.",
+  },
+];
+
+export const CONTACT_METHODS = [
+  {
+    icon: "📧",
+    label: "Email Us",
+    value: "hello@politicalCA.in",
+    href: "mailto:hello@politicalCA.in",
+    desc: "We reply within 4 business hours",
+  },
+  {
+    icon: "📞",
+    label: "Call Us",
+    value: "+91 98765 43210",
+    href: "tel:+919876543210",
+    desc: "Mon–Sat, 10 AM – 7 PM IST",
+  },
+  {
+    icon: "💬",
+    label: "WhatsApp",
+    value: "Chat directly",
+    href: "https://wa.me/919876543210",
+    desc: "Quickest way to reach us",
   },
 ];

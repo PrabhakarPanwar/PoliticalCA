@@ -10,7 +10,7 @@ export default function HomePage() {
 
         <div className="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-16 items-center">
           {/* Left copy */}
-          <div>
+          <div className="text-center">
             <span className="inline-block text-xs font-bold tracking-widest text-[#F59E0B] uppercase mb-4">
               Meta Advertising Agency
             </span>
@@ -28,17 +28,17 @@ export default function HomePage() {
             </p>
             <div className="flex flex-wrap gap-4">
               <a
-                href="#contact"
-                className="bg-[#2563EB] hover:bg-blue-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors"
+                href="/contact"
+                className="bg-[#2563EB] hover:bg-blue-500 text-white font-semibold px-6 py-3 mx-auto rounded-lg transition-colors"
               >
                 Start Your Campaign
               </a>
-              <a
+              {/* <a
                 href="#results"
                 className="border border-white/20 hover:border-white/50 text-white/80 hover:text-white font-semibold px-6 py-3 rounded-lg transition-colors"
               >
                 See Results →
-              </a>
+              </a> */}
             </div>
           </div>
 
@@ -48,7 +48,7 @@ export default function HomePage() {
               {/* FB top bar */}
               <div className="px-4 pt-4 pb-3 flex items-center gap-3 border-b border-gray-100">
                 <div className="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-black text-sm">
-                  VR
+                  CA
                 </div>
                 <div>
                   <p className="text-sm font-semibold leading-none">
@@ -228,7 +228,7 @@ export default function HomePage() {
               we'll build a Meta strategy around your exact goals.
             </p>
             <a
-              href="mailto:hello@voltreach.in"
+              href="mailto:hello@politicalca.in"
               className="inline-block bg-[#F59E0B] hover:bg-amber-400 text-[#0A0F1E] font-black px-8 py-4 rounded-xl text-lg transition-colors shadow-lg"
             >
               Book a Free Strategy Call

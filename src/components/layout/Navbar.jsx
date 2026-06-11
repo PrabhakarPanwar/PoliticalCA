@@ -24,7 +24,7 @@ export default function Navbar() {
                     ))}
                 </nav>
                 <a
-                    href="#contact"
+                    href="/contact"
                     className="text-sm font-semibold bg-[#2563EB] hover:bg-blue-500 text-white px-4 py-2 rounded-lg transition-colors"
                 >
                     Get Started
