@@ -42,15 +42,15 @@ export const CONTACT_METHODS = [
   {
     icon: "📞",
     label: "Call Us",
-    value: "+91 98765 43210",
-    href: "tel:+919876543210",
+    value: "+91 89389 29065",
+    href: "tel:+918938929065",
     desc: "Mon–Sat, 10 AM – 7 PM IST",
   },
   {
     icon: "💬",
     label: "WhatsApp",
     value: "Chat directly",
-    href: "https://wa.me/919876543210",
+    href: "https://wa.me/918938929065",
     desc: "Quickest way to reach us",
   },
 ];

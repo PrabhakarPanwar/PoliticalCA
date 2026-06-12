@@ -30,7 +30,7 @@ export default function ContactPage() {
         <div className="absolute -top-40 -right-40 w-[500px] h-[500px] bg-blue-600/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="max-w-6xl mx-auto px-6 py-20 w-full">
+        <div className="max-w-6xl mx-auto px-6 py-20 w-full z-10">
           <span className="inline-block text-xs font-bold tracking-widest text-[#F59E0B] uppercase mb-4">
             Get In Touch
           </span>
@@ -109,7 +109,7 @@ export default function ContactPage() {
                       type="tel"
                       value={form.phone}
                       onChange={handleChange}
-                      placeholder="+91 98765 43210"
+                      placeholder="+91 89389 29065"
                       className="w-full bg-white/5 border border-white/10 focus:border-blue-500/60 rounded-xl px-4 py-3 text-white placeholder-white/20 outline-none transition-colors text-sm"
                     />
                   </div>
@@ -154,11 +154,10 @@ export default function ContactPage() {
                         onClick={() =>
                           setForm((prev) => ({ ...prev, service: s }))
                         }
-                        className={`px-4 py-2 rounded-lg text-sm font-semibold border transition-all ${
-                          form.service === s
-                            ? "bg-[#2563EB] border-blue-500 text-white"
-                            : "bg-white/5 border-white/10 text-white/50 hover:border-white/30 hover:text-white/80"
-                        }`}
+                        className={`px-4 py-2 rounded-lg text-sm font-semibold border transition-all ${form.service === s
+                          ? "bg-[#2563EB] border-blue-500 text-white"
+                          : "bg-white/5 border-white/10 text-white/50 hover:border-white/30 hover:text-white/80"
+                          }`}
                       >
                         {s}
                       </button>
@@ -222,10 +221,10 @@ export default function ContactPage() {
 
             {/* Meta Ad preview — same card from homepage */}
             <div className="relative mt-2">
-              <div className="w-full bg-white rounded-2xl shadow-2xl overflow-hidden text-gray-900">
+              <div className="md:w-[70%] lg:w-full mx-auto bg-white rounded-2xl shadow-2xl overflow-hidden text-gray-900">
                 <div className="px-4 pt-4 pb-3 flex items-center gap-3 border-b border-gray-100">
                   <div className="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-black text-sm">
-                    VR
+                    CA
                   </div>
                   <div>
                     <p className="text-sm font-semibold leading-none">
@@ -260,12 +259,12 @@ export default function ContactPage() {
                       Get a Free Audit
                     </p>
                   </div>
-                  <a href="tel:+919876543210" className="bg-blue-600 text-white text-sm font-semibold px-4 py-2 rounded-lg">
+                  <a href="tel:+918938929065" className="bg-blue-600 text-white text-sm font-semibold px-4 py-2 rounded-lg">
                     Contact Us
                   </a>
                 </div>
               </div>
-              <div className="absolute -top-4 -right-4 bg-[#F59E0B] text-[#0A0F1E] text-xs font-black px-3 py-1.5 rounded-full shadow-lg rotate-3">
+              <div className="absolute -top-4 -right-4 md:right-20 lg:-right-4  bg-[#F59E0B] text-[#0A0F1E] text-xs font-black px-3 py-1.5 rounded-full shadow-lg rotate-3">
                 LIVE AD PREVIEW
               </div>
             </div>

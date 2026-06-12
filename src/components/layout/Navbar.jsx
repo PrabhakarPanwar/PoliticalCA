@@ -12,7 +12,7 @@ export default function Navbar() {
                         Political<span className="text-[#F59E0B]">CA</span>
                     </span>
                 </NavLink>
-                <nav className="flex  items-center gap-3">
+                <nav className="flex hidden md:flex items-center gap-3">
                     {NAV_LINKS.map((i) => (
                         <NavLink
                             key={i.href}
@@ -22,11 +22,11 @@ export default function Navbar() {
                             {i.label}
                         </NavLink>
                     ))}
-                </nav>
+                    </nav>
                 <a
                     href="/contact"
                     className="text-sm font-semibold bg-[#2563EB] hover:bg-blue-500 text-white px-4 py-2 rounded-lg transition-colors"
-                >
+                    >
                     Get Started
                 </a>
             </div>

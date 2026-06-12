@@ -8,7 +8,7 @@ export default function HomePage() {
         <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-16 items-center">
+        <div className="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-16 items-center z-10">
           {/* Left copy */}
           <div className="text-center">
             <span className="inline-block text-xs font-bold tracking-widest text-[#F59E0B] uppercase mb-4">
