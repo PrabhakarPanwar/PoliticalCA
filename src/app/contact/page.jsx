@@ -1,5 +1,7 @@
 "use client";
-import { CONTACT_METHODS, SERVICES_LIST } from "@/assets/label";
+import { CONTACT_METHODS} from "@/assets/label";
+import { SERVICES_LIST } from "@/assets/services";
+import Image from "next/image";
 import { useState } from "react";
 
 
@@ -79,7 +81,7 @@ export default function ContactPage() {
                       required
                       value={form.name}
                       onChange={handleChange}
-                      placeholder="Aditya Negi"
+                      placeholder="Poititcal CA"
                       className="w-full bg-white/5 border border-white/10 focus:border-blue-500/60 focus:bg-white/8 rounded-xl px-4 py-3 text-white placeholder-white/20 outline-none transition-colors text-sm"
                     />
                   </div>
@@ -93,7 +95,7 @@ export default function ContactPage() {
                       required
                       value={form.email}
                       onChange={handleChange}
-                      placeholder="aditya@example.com"
+                      placeholder="capolitical5@gmail.com"
                       className="w-full bg-white/5 border border-white/10 focus:border-blue-500/60 rounded-xl px-4 py-3 text-white placeholder-white/20 outline-none transition-colors text-sm"
                     />
                   </div>
@@ -109,11 +111,11 @@ export default function ContactPage() {
                       type="tel"
                       value={form.phone}
                       onChange={handleChange}
-                      placeholder="+91 89389 29065"
+                      placeholder="+91 86798 86554"
                       className="w-full bg-white/5 border border-white/10 focus:border-blue-500/60 rounded-xl px-4 py-3 text-white placeholder-white/20 outline-none transition-colors text-sm"
                     />
                   </div>
-                  <div>
+                  {/* <div>
                     <label className="block text-xs font-bold tracking-widest text-white/40 uppercase mb-2">
                       Monthly Budget
                     </label>
@@ -139,7 +141,7 @@ export default function ContactPage() {
                         ₹5,00,000+
                       </option>
                     </select>
-                  </div>
+                  </div> */}
                 </div>
 
                 <div>
@@ -206,15 +208,17 @@ export default function ContactPage() {
                 rel="noopener noreferrer"
                 className="bg-white/5 hover:bg-white/10 border border-white/10 hover:border-blue-500/40 rounded-2xl p-5 flex items-start gap-4 transition-all group"
               >
-                <span className="text-2xl mt-0.5">{c.icon}</span>
-                <div>
-                  <p className="text-xs font-bold tracking-widest text-[#F59E0B] uppercase mb-0.5">
-                    {c.label}
-                  </p>
-                  <p className="text-sm font-bold text-white group-hover:text-blue-400 transition-colors">
-                    {c.value}
-                  </p>
-                  <p className="text-xs text-white/40 mt-0.5">{c.desc}</p>
+                <div className="flex gap-6 items-center">
+                  <Image src={c.icon} alt={c.label} width={30} height={30} className="rounded-lg" />
+                  <div>
+                    <p className="text-xs font-bold tracking-widest text-[#F59E0B] uppercase mb-0.5">
+                      {c.label}
+                    </p>
+                    <p className="text-sm font-bold text-white group-hover:text-blue-400 transition-colors">
+                      {c.value}
+                    </p>
+                    <p className="text-xs text-white/40 mt-0.5">{c.desc}</p>
+                  </div>
                 </div>
               </a>
             ))}

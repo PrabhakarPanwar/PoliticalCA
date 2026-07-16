@@ -1,11 +1,10 @@
-import { pic } from "@/assets/image";
 import NavLink from "../ui/NavLink";
 import { NAV_LINKS } from "@/assets/label.js";
 
 
 export default function Navbar() {
     return (
-        <header className="fixed top-0 inset-x-0 z-50 border-b border-white/10 backdrop-blur-md bg-[#0A0F1E]/80">
+        <header className=" border-b border-white/10 ">
             <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
                 <NavLink href="/">
                     <span className="text-xl font-black tracking-tight text-white">

@@ -20,3 +20,12 @@ export const SERVICES = [
     desc: "Multi-touch sequences that re-engage warm audiences and move them from interest to decision.",
   },
 ];
+
+export const SERVICES_LIST = [
+  "Political Campaign Ads",
+  "Business Growth Ads",
+  "Retargeting & Funnel",
+  "Creative Production",
+  "Strategy & Audit",
+  "Other",
+];
